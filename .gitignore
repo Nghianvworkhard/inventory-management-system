@@ -1,0 +1,41 @@
+# Dependencies (backend + frontend)
+node_modules/
+
+# Environment
+.env
+.env.*
+
+# Build output
+dist/
+build/
+dist-ssr/
+
+# Logs
+*.log
+logs/
+
+# Coverage
+coverage/
+.nyc_output/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+*.tmp
+*.temp
+.tmp/
+.temp/
+
+# Runtime
+*.pid
+*.seed
+*.pid.lock
+
+# Local config
+*.local
